@@ -279,6 +279,7 @@ The routines transfer 128-byte sectors between the SD disk controller and the CP
 | `BIOS_RD_WR.asm` | CP/M BIOS integration example / BIOS組み込み例 |
 | `SDカードIFの接続.pdf` | Interface wiring / 接続資料 |
 | `README.md` | Project documentation / プロジェクト説明 |
+| `LICENSE` | MIT License / MITライセンス |
 
 ---
 
@@ -301,20 +302,19 @@ This project is part of a series of homebuilt retrocomputing systems.
 This repository contains companion source code and technical materials for a book documenting the development of a homebuilt CP/M computer.
 
 ---
-
 ## License / ライセンス
 
 Copyright (c) 2026 Jun Watanabe
 
-著者オリジナルのソースコードはMITライセンスで公開する予定です。
+著者オリジナルのソースコードはMITライセンスで公開します。
+詳細は [LICENSE](LICENSE) を参照してください。
 
 第三者のソフトウェアやライブラリは、それぞれのライセンス条件に従います。
 
-The author's original source code is intended to be released under the MIT License.
+The author's original source code is released under the MIT License.
+See [LICENSE](LICENSE) for details.
 
 Third-party software and libraries remain subject to their respective license terms.
-
----
 
 ## AI Assistance / AIの活用
 
